@@ -335,23 +335,10 @@ void deleteAccount() {
 
     if (!found) printf("Account not found or PIN incorrect!\n");
 }
-
-/* Sample run demonstration printed to console */
-void sampleRun() {
-    printf("\n--- Sample Run ---\n");
-    printf("1) Create account: AccNo=123 Name=Bhoopathy Balance=0 PIN=4321\n");
-    printf("2) Deposit 500 to AccNo=123 (enter PIN 4321) -> Balance becomes 500.00\n");
-    printf("3) Exit and restart program. Display Accounts -> shows AccNo=123 with Balance=500.00\n");
-    printf("4) Change name: Update AccNo=123 (enter PIN 4321) -> New Name set\n");
-    printf("5) Change PIN: Change PIN for AccNo=123 (enter old PIN 4321) -> New PIN set\n");
-    printf("6) Delete account: Delete AccNo=123 (enter PIN) -> account removed\n");
-    printf("--- End of Sample ---\n\n");
-}
-
 int main() {
     int choice;
     while (1) {
-        printf("\n====== BANKING SYSTEM (PRO) ======\n");
+        printf("\n====== BANKING SYSTEM ======\n");
         printf("1. Create Account\n");
         printf("2. Display All Accounts\n");
         printf("3. Search Account by Number\n");
@@ -360,8 +347,7 @@ int main() {
         printf("6. Update Account Name\n");
         printf("7. Change PIN\n");
         printf("8. Delete Account\n");
-        printf("9. Show Sample Run\n");
-        printf("10. Exit\n");
+        printf("9. Exit\n");
         printf("Enter your choice: ");
         scanf("%d", &choice);
 
@@ -374,8 +360,7 @@ int main() {
             case 6: updateAccountName(); break;
             case 7: changePin(); break;
             case 8: deleteAccount(); break;
-            case 9: sampleRun(); break;
-            case 10: printf(\"Exiting...\\n\"); exit(0);
+            case 9: printf(\"Exiting...\\n\"); exit(0);
             default: printf(\"Invalid choice! Try again.\\n\");
         }
     }
