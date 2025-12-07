@@ -360,8 +360,8 @@ int main() {
             case 6: updateAccountName(); break;
             case 7: changePin(); break;
             case 8: deleteAccount(); break;
-            case 9: printf(\"Exiting...\\n\"); exit(0);
-            default: printf(\"Invalid choice! Try again.\\n\");
+            case 9: printf("Exiting...\\n"); exit(0);
+            default: printf("Invalid choice! Try again.\\n");
         }
     }
     return 0;
